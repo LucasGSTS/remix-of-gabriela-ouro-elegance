@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logoAsset from "@/assets/logo-dra-gabriela-tavares.png.asset.json";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -48,8 +48,8 @@ const Header = () => {
       }`}
     >
       <div className="container mx-auto px-4 py-3 md:py-4 flex items-center justify-between">
-        <div className="flex items-center">
-          <img src={logo} alt="Dra. Gabriela Tavares Leme" className="h-10 md:h-14" />
+        <div className="flex items-center rounded-lg bg-foreground px-3 py-2 shadow-sm">
+          <img src={logoAsset.url} alt="Dra. Gabriela Tavares" className="h-14 md:h-20 w-auto" />
         </div>
 
         {/* Desktop Navigation */}

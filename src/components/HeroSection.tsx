@@ -68,7 +68,7 @@ const HeroSection = () => {
             </div>
             <div className="flex items-center gap-2 animate-float justify-center" style={{ animationDelay: "0.6s" }}>
               <MapPin className="h-5 w-5 md:h-6 md:w-6 text-primary flex-shrink-0" />
-              <span>Bigorrilho, Curitiba</span>
+              <span>Unika, Curitiba</span>
             </div>
           </div>
         </div>

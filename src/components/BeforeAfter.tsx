@@ -1,16 +1,52 @@
 import beforeAfter1 from "@/assets/before-after-1.jpeg";
 import beforeAfter2 from "@/assets/before-after-2.jpeg";
+import beforeAfter3Asset from "@/assets/before-after-3.jpeg.asset.json";
+import beforeAfter4Asset from "@/assets/before-after-4.jpeg.asset.json";
+import beforeAfter5Asset from "@/assets/before-after-5.jpeg.asset.json";
+import beforeAfter6Asset from "@/assets/before-after-6.jpeg.asset.json";
 
 const cases = [
   {
     src: beforeAfter1,
+    width: 900,
+    height: 1600,
     title: "Glabela",
     description: "Suavização das linhas de expressão entre as sobrancelhas",
   },
   {
     src: beforeAfter2,
+    width: 900,
+    height: 1600,
     title: "Testa",
     description: "Redução das rugas horizontais da testa",
+  },
+  {
+    src: beforeAfter3Asset.url,
+    width: 1026,
+    height: 1280,
+    title: "Região dos Olhos",
+    description: "Suavização das linhas de expressão ao redor dos olhos",
+  },
+  {
+    src: beforeAfter4Asset.url,
+    width: 1280,
+    height: 1278,
+    title: "Perfil Facial",
+    description: "Resultado personalizado para harmonização do perfil",
+  },
+  {
+    src: beforeAfter5Asset.url,
+    width: 1114,
+    height: 1280,
+    title: "Testa",
+    description: "Suavização das rugas horizontais da testa",
+  },
+  {
+    src: beforeAfter6Asset.url,
+    width: 1051,
+    height: 1280,
+    title: "Lábios",
+    description: "Harmonização do contorno e do volume dos lábios",
   },
 ];
 
@@ -29,15 +65,18 @@ const BeforeAfter = () => {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
-          {cases.map((caseItem, index) => (
+        <div className="grid sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto items-start">
+          {cases.map((caseItem) => (
             <div
-              key={index}
+              key={caseItem.src}
               className="group relative overflow-hidden rounded-2xl border-2 border-primary/20 hover:border-primary/40 transition-all duration-500 shadow-lg hover:shadow-2xl"
             >
               <img
                 src={caseItem.src}
                 alt={`Antes e depois - ${caseItem.title}`}
+                width={caseItem.width}
+                height={caseItem.height}
+                loading="lazy"
                 className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-foreground/90 to-transparent p-4 md:p-6">

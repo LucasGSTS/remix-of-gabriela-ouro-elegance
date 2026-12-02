@@ -1,9 +1,14 @@
 import { MapPin, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+const GOOGLE_MAPS_URL =
+  "https://maps.google.com/maps?sca_esv=4840bec288ff1e54&fvr=1&pvq=Cg0vZy8xMXZ0YnEwaDR3&vet=10CAAQoqAOahcKEwiY--zVu7WYAxUAAAAAHQAAAAAQGg..i&cs=1&um=1&ie=UTF-8&fb=1&gl=br&sa=X&ftid=0x94dce311561e389f:0x176d95bf5928a632";
+const GOOGLE_MAPS_EMBED_URL =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.884571939599!2d-49.318929999999995!3d-25.4755295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce311561e389f%3A0x176d95bf5928a632!2sUnika%20-%20Odontologia%20Especializada!5e0!3m2!1spt-BR!2sbr!4v1796240104436!5m2!1spt-BR!2sbr";
+
 const Location = () => {
   const openMaps = () => {
-    window.open("https://maps.google.com/?q=Bigorrilho,Curitiba,PR", "_blank");
+    window.open(GOOGLE_MAPS_URL, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -14,7 +19,7 @@ const Location = () => {
             Nossa <span className="text-primary">Localização</span>
           </h2>
           <p className="text-base md:text-lg text-foreground/70">
-            Atendimento em Curitiba, no bairro Bigorrilho
+            Atendimento em Curitiba, na Unika - Odontologia Especializada
           </p>
         </div>
 
@@ -27,10 +32,10 @@ const Location = () => {
                 </div>
                 <div>
                   <h3 className="font-serif text-xl md:text-2xl text-foreground mb-2">Endereço</h3>
-                  <p className="text-foreground/70 text-sm md:text-base">Bigorrilho, Curitiba - PR</p>
-                  <p className="text-foreground/70 text-xs md:text-sm mt-1">
-                    *Endereço completo fornecido após agendamento
+                  <p className="text-foreground/70 text-sm md:text-base">
+                    Unika - Odontologia Especializada
                   </p>
+                  <p className="text-foreground/70 text-sm md:text-base mt-1">Curitiba - PR</p>
                 </div>
               </div>
 
@@ -44,16 +49,14 @@ const Location = () => {
             </div>
 
             <div className="relative h-[280px] md:h-[400px] rounded-2xl overflow-hidden border-2 border-primary/20 shadow-xl order-1 md:order-2">
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary/5"></div>
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center z-10">
-                  <div className="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 rounded-full bg-primary/20 backdrop-blur-sm mb-4 animate-pulse-glow">
-                    <MapPin className="h-8 w-8 md:h-10 md:w-10 text-primary" />
-                  </div>
-                  <p className="text-foreground font-serif text-xl md:text-2xl">Bigorrilho</p>
-                  <p className="text-foreground/70 text-sm md:text-base">Curitiba - PR</p>
-                </div>
-              </div>
+              <iframe
+                src={GOOGLE_MAPS_EMBED_URL}
+                title="Localização da Unika - Odontologia Especializada em Curitiba"
+                className="absolute inset-0 h-full w-full border-0"
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
             </div>
           </div>
         </div>

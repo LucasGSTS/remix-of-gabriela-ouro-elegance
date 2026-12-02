@@ -8,7 +8,7 @@ const AboutDoctor = () => {
             <div className="relative w-48 sm:w-64 md:w-full max-w-md mx-auto">
               <div className="absolute inset-0 rounded-full bg-gold-shimmer blur-2xl opacity-30 animate-pulse-glow"></div>
               <div className="relative aspect-square rounded-full overflow-hidden border-4 border-primary/30 shadow-2xl">
-                <img src={doctorImage} alt="Dra. Gabriela Tavares Leme" className="w-full h-full object-cover" />
+                <img src={doctorImage} alt="Dra. Gabriela Tavares" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
