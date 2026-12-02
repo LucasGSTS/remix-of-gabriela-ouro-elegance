@@ -1,7 +1,7 @@
 import { CircularTestimonials } from "@/components/ui/circular-testimonials";
 import wrinklesImg from "@/assets/treatment-wrinkles.jpg";
 import bruxismImg from "@/assets/treatment-bruxism.jpg";
-import hyperhidrosisImg from "@/assets/treatment-hyperhidrosis.jpg";
+import hyperhidrosisImg from "@/assets/treatment-hiperidrose-horizontal.jpg.asset.json";
 
 const treatments = [
   {
@@ -20,7 +20,7 @@ const treatments = [
     quote: "Controle do suor excessivo nas axilas, mãos e pés. Mais conforto, confiança e qualidade de vida no dia a dia.",
     name: "Hiperidrose - Suor Excessivo",
     designation: "Tratamento de Bem-Estar",
-    src: hyperhidrosisImg,
+    src: hyperhidrosisImg.url,
   },
 ];
 

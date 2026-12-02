@@ -1,5 +1,5 @@
 import { Instagram, Mail, Phone } from "lucide-react";
-import logoAsset from "@/assets/logo-dra-gabriela-tavares.png.asset.json";
+import logoAsset from "@/assets/logo-dra-gabriela-tavares-dourada.png.asset.json";
 const Footer = () => {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -15,9 +15,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-10 md:py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 mb-8 md:mb-12">
           <div className="col-span-2 md:col-span-1">
-            <div className="mb-4 inline-block rounded-lg bg-foreground px-4 py-3 shadow-sm">
-              <img src={logoAsset.url} alt="Dra. Gabriela Tavares" className="h-20 md:h-24 w-auto" />
-            </div>
+            <img src={logoAsset.url} alt="Dra. Gabriela Tavares" className="mb-4 h-20 md:h-24 w-auto" />
             <p className="text-xs md:text-sm text-foreground/60 leading-relaxed">
               Especialista em estética avançada e aplicação de toxina botulínica em Curitiba.
             </p>
